@@ -11,6 +11,7 @@
 ### Windows computers
 
 - Primary build: Ryzen 9950x, RTX 5080 16GB, 64GB RAM, 10Gbit Ethernet [Detailed specs](https://be.pcpartpicker.com/list/PPnyLy)
+- Microsoft Surface Laptop 15" with Snapdragon X2 Plus (10-core ARM64), 16GB RAM, 512GB SSD, Windows 11 on ARM
 - [Lenovo Slim 7 Pro X](https://www.lenovo.com/us/en/p/laptops/lenovo/lenovo_slim_series/lenovo-slim-7-pro-x-14-inch-amd/len101l0011) laptop with Ryzen 6800HS, 120Hz 2k display, RTX 3050, 16 GB RAM, 1TB SSD
 
 ### Screens
