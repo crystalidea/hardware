@@ -12,6 +12,7 @@
 ### Windows computers
 
 - Primary build: Ryzen 9950x, RTX 5080 16GB, 64GB RAM, 10Gbit Ethernet [Detailed specs](https://be.pcpartpicker.com/list/PPnyLy)
+- [Lenovo ThinkPad X9 15p Gen 1 Aura Edition](https://psref.lenovo.com/Product/ThinkPad/ThinkPad_X9_15p_Gen_1_Aura_Edition) laptop with Core Ultra X7 358H (16-core), Arc B390, 15.3" 2.8K 120Hz OLED touch display, 32GB RAM, 1TB SSD
 - Microsoft Surface Laptop 15" with Snapdragon X2 Plus (10-core ARM64), 16GB RAM, 512GB SSD, Windows 11 on ARM
 - [Lenovo Slim 7 Pro X](https://www.lenovo.com/us/en/p/laptops/lenovo/lenovo_slim_series/lenovo-slim-7-pro-x-14-inch-amd/len101l0011) laptop with Ryzen 6800HS, 120Hz 2k display, RTX 3050, 16 GB RAM, 1TB SSD
 
